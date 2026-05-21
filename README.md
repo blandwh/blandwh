@@ -22,7 +22,6 @@ I'm a student at Zhejiang University, currently learning computer science and pr
 
 - 🎓 Student at Zhejiang University
 - 💻 Interested in programming and computer science
-- 🌱 Currently learning Python, C, C++, Java
 - 📚 Always learning and trying to build something useful
 
 ## Tech Stack
